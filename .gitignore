@@ -50,3 +50,6 @@ Thumbs.db
 # Secrets
 .env
 .env.*
+
+# Reading tool
+.code_reader/
